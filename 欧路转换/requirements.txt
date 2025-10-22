@@ -1,0 +1,41 @@
+# 欧路词典转换工具包依赖文件
+# 适用于 Python 3.8+
+
+# 核心依赖 (Python标准库，无需安装)
+# os
+# sys
+# struct
+# json
+# datetime
+# pathlib
+# configparser
+# argparse
+# threading
+# subprocess
+
+# GUI依赖 (通常随Python安装)
+# tkinter
+
+# 可选依赖 (用于增强功能)
+# 如果需要处理特殊编码或格式，可以安装以下包:
+
+# chardet>=4.0.0          # 字符编码检测
+# lxml>=4.6.0             # XML处理
+# beautifulsoup4>=4.9.0   # HTML/XML解析
+# requests>=2.25.0        # HTTP请求 (用于在线功能)
+
+# 开发和测试依赖
+# pytest>=6.0.0          # 单元测试
+# pytest-cov>=2.10.0     # 测试覆盖率
+
+# 注意:
+# 1. 本工具主要使用Python标准库，无需额外安装依赖
+# 2. 如果遇到编码问题，可以安装 chardet
+# 3. 如果需要处理XML格式，可以安装 lxml
+# 4. 所有可选依赖都不是必需的，工具可以在没有它们的情况下正常运行
+
+# 安装可选依赖的命令:
+# pip install chardet lxml beautifulsoup4 requests
+
+# 安装开发依赖的命令:
+# pip install pytest pytest-cov
